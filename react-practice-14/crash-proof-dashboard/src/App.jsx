@@ -5,6 +5,7 @@ import BombWidget from "./components/BombWidget";
 import UserListWidget from "./components/UserListWidget";
 import "./App.css";
 import { useState } from "react";
+import ErrorLogPanel from "./components/ErrorLogPanel";
 
 function Card({ title, children }) {
   return (
@@ -77,6 +78,7 @@ function App() {
             </ErrorBoundary>
           </card>
         </div>
+        <ErrorLogPanel />
       </main>
     </ErrorBoundary>
   );
